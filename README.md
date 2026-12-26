@@ -1,19 +1,13 @@
-<div align="center">
-
-![Tiny Commands: Tiny versions of Minecraft commands](https://cdn.modrinth.com/data/cached_images/09cff6f630c85bb6a70ca98e16a905d102c2a8d3.png)
+<center>
 
 # Tiny Commands
+</center>
 
-**Completing various tasks will be faster, thanks to tiny versions of Minecraft commands.**  
-For example, you no longer need to write _**/time set day**_, this action will replace by the command _**/day**_.
+![Tiny Commands: Tiny versions of Minecraft commands](https://cdn.modrinth.com/data/cached_images/09cff6f630c85bb6a70ca98e16a905d102c2a8d3.png)
+---
+**Tiny Commands** is a **Fabric** and **NeoForge** mod for Minecraft 1.20.1 and later that adds tiny versions of Minecraft commands to make everyday tasks faster. For example, you no longer need to write _**/time set day**_, the command _**/day**_ does it for you.
 
-</div>
-
-```
-Note: This is a client-side mod. You do not need to install this on servers to use it.
-```
-
-<div align="center">
+> The mod is client-side only, and does nothing on the server-side.
 
 ---
 
@@ -69,4 +63,4 @@ Note: This is a client-side mod. You do not need to install this on servers to u
 [![Support my mods on Ko-fi!](https://i.ibb.co/kg627r0J/ko-fi.png)](https://ko-fi.com/korovagg)
 [![CurseForge](https://i.ibb.co/57rNyyy/image.png)](https://www.curseforge.com/minecraft/mc-mods/tinycommands) [![Modrinth](https://i.ibb.co/TqwWmF06/1.png)](https://modrinth.com/mod/tinycommands)
 
-</div>
+</center>

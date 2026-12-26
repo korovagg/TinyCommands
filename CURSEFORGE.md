@@ -1,10 +1,8 @@
 ![Tiny Commands](https://cdn.modrinth.com/data/cached_images/09cff6f630c85bb6a70ca98e16a905d102c2a8d3.png)
 
-**Completing various tasks will be faster, thanks to tiny versions of Minecraft commands.** For example, you no longer need to write **/time set day**, this action will replace by the command **/day**.  
+**Tiny Commands** is a **Fabric** and **NeoForge** mod for Minecraft 1.20.1 and later that adds tiny versions of Minecraft commands to make everyday tasks faster. For example, you no longer need to write **/time set day**, the command **/day** does it for you.
 
-```
-Note: This is a client-side mod. You do not need to install this on servers to use it.
-```
+> The mod is client-side only, and does nothing on the server-side.
 
 ---
 
